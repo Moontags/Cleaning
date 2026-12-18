@@ -68,7 +68,7 @@ export function FloorCleaningResults() {
           <figcaption>{t("campaign.results.corridor.title")}.</figcaption>
         </figure>
       </div>
-      <div className="floor-campaign-results-footer"><p>{t("campaign.results.note")}</p><Link href={quoteHref} className="floor-campaign-text-link">{t("campaign.results.cta")}<ArrowUpRight size={18} aria-hidden="true" /></Link></div>
+      <div className="floor-campaign-results-footer"><p>{t("campaign.results.note")}</p></div>
     </section>
   );
 }
