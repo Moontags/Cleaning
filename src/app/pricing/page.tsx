@@ -118,10 +118,9 @@ export default function PricingPage() {
           className="pricing-plans grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
           style={{ gap: "1.25rem" }}
         >
-          <FloorCleaningPrice showDetails transparent />
+          <FloorCleaningPrice showDetails />
           {pricingPlans.map((plan, index) => (
             <Card
-              transparent
               key={index}
               icon={plan.icon}
               title={plan.name}

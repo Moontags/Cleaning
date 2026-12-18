@@ -12,11 +12,11 @@ const config: Config = {
         // Huom: Tailwind 4 lukee paletin globals.css:n @theme-lohkosta.
         // Nämä pidetään samoina, jotta arvot eivät eroa kahdessa paikassa.
         primary: {
-          DEFAULT: '#78644f',
-          dark: '#574535',
-          darker: '#403226',
-          darkest: '#2b241e',
-          light: '#b7a38a',
+          DEFAULT: '#557b6b',
+          dark: '#385e50',
+          darker: '#203f35',
+          darkest: '#263d34',
+          light: '#83b99a',
         },
         emerald: {
           100: '#f3f4f6',

@@ -14,12 +14,12 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   const headingClass =
-    "text-[11px] font-medium text-[#9c9182] uppercase tracking-[0.8px]";
+    "text-[11px] font-medium text-[#425e50] uppercase tracking-[0.8px]";
   const linkClass =
-    "text-xs text-[#6e6557] hover:text-primary-dark transition-colors duration-200 inline-block";
+    "text-xs text-[#364f43] hover:text-primary-dark transition-colors duration-200 inline-block";
 
   return (
-    <footer className="bg-[#faf8f3] border-t border-[#e7ded0] text-[#6e6557]">
+    <footer className="bg-[#fafcf9] border-t border-[#dbe7de] text-[#364f43]">
       <div className="section-container" style={{ paddingTop: '2rem', paddingBottom: '1.5rem' }}>
         <div className="grid grid-cols-1 md:grid-cols-4" style={{ gap: '2.5rem' }}>
           {/* Service Areas */}
@@ -29,37 +29,37 @@ export default function Footer() {
             </h4>
             <ul style={{ display: 'flex', flexDirection: 'column', gap: '0.375rem' }}>
               <li>
-                <span className="text-xs text-[#6e6557]">
+                <span className="text-xs text-[#364f43]">
                   {t('footer.area.riihimaki')}
                 </span>
               </li>
               <li>
-                <span className="text-xs text-[#6e6557]">
+                <span className="text-xs text-[#364f43]">
                   {t('footer.area.hyvinkaa')}
                 </span>
               </li>
               <li>
-                <span className="text-xs text-[#6e6557]">
+                <span className="text-xs text-[#364f43]">
                   {t('footer.area.nurmijärvi')}
                 </span>
               </li>
               <li>
-                <span className="text-xs text-[#6e6557]">
+                <span className="text-xs text-[#364f43]">
                   {t('footer.area.jarvenpaa')}
                 </span>
               </li>
               <li>
-                <span className="text-xs text-[#6e6557]">
+                <span className="text-xs text-[#364f43]">
                   {t('footer.area.tuusula')}
                 </span>
               </li>
               <li>
-                <span className="text-xs text-[#6e6557]">
+                <span className="text-xs text-[#364f43]">
                   {t('footer.area.hameenlinna')}
                 </span>
               </li>
               <li>
-                <span className="text-xs text-[#6e6557]">
+                <span className="text-xs text-[#364f43]">
                   {t('footer.area.kanta_hame')}
                 </span>
               </li>
@@ -112,7 +112,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <span className="text-xs text-[#6e6557]">
+                <span className="text-xs text-[#364f43]">
                   Y-tunnus: 2166541-5
                 </span>
               </li>
@@ -178,7 +178,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start" style={{ gap: '0.5rem' }}>
                 <MapPin className="h-4 w-4 text-primary shrink-0" style={{ marginTop: '2px' }} />
-                <span className="text-xs text-[#6e6557]">
+                <span className="text-xs text-[#364f43]">
                   Petsamonkatu
                   <br />
                   11120 Riihimäki
@@ -190,7 +190,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div
-          className="border-t border-[#e7ded0] flex justify-between text-[11px] text-[#a89e8f]"
+          className="border-t border-[#dbe7de] flex justify-between text-[11px] text-[#425e50]"
           style={{ marginTop: '2rem', paddingTop: '0.875rem' }}
         >
           <span>© {currentYear} Siivousote</span>

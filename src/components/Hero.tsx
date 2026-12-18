@@ -100,7 +100,7 @@ export default function Hero({
         } ${
           imageSrc
             ? "site-photo-hero"
-            : "bg-surface text-[#36302a]"
+            : "bg-surface text-[#263d34]"
         } overflow-hidden`}
       >
         {/** Render background image if provided */}

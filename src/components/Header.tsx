@@ -83,7 +83,7 @@ export default function Header() {
             className="flex items-center space-x-3 flex-shrink-0 group"
           >
             <Logo
-              color="#36302a"
+              color="#263d34"
               className="transition-transform duration-300 max-h-[80px] group-hover:scale-110"
             />
           </Link>
@@ -117,7 +117,7 @@ export default function Header() {
 
                 {/* Dropdown menu - PARANNETTU */}
                 <div
-                  className={`absolute left-0 top-full mt-2 w-64 bg-white rounded-lg ring-1 ring-black/5 transition-all duration-200 ${
+                  className={`absolute left-0 top-full mt-2 w-64 bg-card rounded-2xl shadow-lg ring-1 ring-black/5 transition-all duration-200 ${
                     desktopServicesOpen
                       ? "opacity-100 visible translate-y-0"
                       : "opacity-0 invisible -translate-y-2"
@@ -168,7 +168,7 @@ export default function Header() {
             {/* CTA Button */}
             <Link
               href="/order"
-              className="bg-primary-dark hover:bg-primary-darker text-white flex items-center justify-center rounded-lg font-medium transition-all duration-300"
+              className="bg-primary-dark hover:bg-primary-darker text-white flex items-center justify-center rounded-xl font-medium transition-all duration-300"
               style={{
                 height: EMPHASIS_HEIGHT,
                 padding: "0 0.875rem",
@@ -189,7 +189,7 @@ export default function Header() {
             >
               <button
                 onClick={() => setLanguage("fi")}
-                className={`flex items-center rounded-lg transition-all duration-300 ${
+                className={`flex items-center rounded-xl transition-all duration-300 ${
                   language === "fi"
                     ? "bg-primary-dark text-white"
                     : "text-gray-700 hover:bg-gray-100 border border-gray-200"
@@ -205,10 +205,10 @@ export default function Header() {
               </button>
               <button
                 onClick={() => setLanguage("en")}
-                className={`flex items-center rounded-lg transition-all duration-300 ${
+                className={`flex items-center rounded-xl transition-all duration-300 ${
                   language === "en"
                     ? "bg-primary-dark text-white"
-                    : "text-gray-700 hover:bg-gray-100 border border-gray-200"
+                    : "text-gray-700 hover:bg-gray-100 border border-transparent"
                 }`}
                 style={{
                   gap: "0.25rem",
@@ -362,7 +362,7 @@ export default function Header() {
                   className={`flex items-center rounded-xl transition-all duration-300 flex-1 justify-center ${
                     language === "en"
                       ? "bg-primary-dark text-white"
-                      : "text-gray-700 hover:bg-gray-50 border border-gray-200"
+                      : "text-gray-700 hover:bg-gray-50 border border-transparent"
                   }`}
                   style={{
                     gap: "0.25rem",

@@ -54,8 +54,8 @@ const translations = {
     "compact.floor.item3": "Vahanpoisto ja vahaus sovitaan erikseen",
 
     "campaign.hero.eyebrow": "Koneelliset peruspesut toimitiloihin",
-    "campaign.hero.title": "Pinttynyt lika pois.",
-    "campaign.hero.titleAccent": "Siisti lattia esiin.",
+    "campaign.hero.title": "Puhdasta jälkeä",
+    "campaign.hero.titleAccent": "Luotettavalla otteella",
     "campaign.hero.description": "Kun tavallinen siivous ei enää riitä, on perusteellisemman pesun aika. Puhdistamme toimistojen, myymälöiden ja muiden toimitilojen pesunkestävät lattiat materiaalin ehdoilla.",
     "campaign.quote": "Pyydä tarjous peruspesusta",
     "campaign.seeResults": "Katso työn jälki",

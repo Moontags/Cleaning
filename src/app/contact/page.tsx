@@ -101,7 +101,7 @@ export default function ContactPage() {
                   <info.icon className="h-7 w-7" />
                 </div>
                 <h3
-                  className="font-semibold text-[#36302a] text-lg"
+                  className="font-semibold text-[#263d34] text-lg"
                   style={{ marginBottom: "0.5rem" }}
                 >
                   {info.title}
@@ -135,7 +135,7 @@ export default function ContactPage() {
           {/* Left Column - Contact Methods */}
           <div>
             <h2
-              className="heading-2 text-[#36302a]"
+              className="heading-2 text-[#263d34]"
               style={{ marginBottom: "2rem" }}
             >
               {t("contact.methods.title")}
@@ -167,14 +167,14 @@ export default function ContactPage() {
                       className={`${card.iconBg} w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 transition-transform duration-300`}
                       style={{
                         background: "linear-gradient(135deg,var(--color-primary-dark),var(--color-primary))",
-                        boxShadow: "0 6px 14px rgba(87,69,53,0.12)",
+                        boxShadow: "0 6px 14px rgba(38, 61, 52,0.12)",
                       }}
                     >
                       <card.icon className="h-6 w-6 text-white" />
                     </div>
                     <div>
                       <h3
-                        className="font-semibold text-[#36302a]"
+                        className="font-semibold text-[#263d34]"
                         style={{ marginBottom: "0.5rem" }}
                       >
                         {card.title}
@@ -202,7 +202,7 @@ export default function ContactPage() {
           {/* Right Column - Map */}
           <div>
             <h2
-              className="heading-2 text-[#36302a]"
+              className="heading-2 text-[#263d34]"
               style={{ marginBottom: "2rem" }}
             >
               {t("contact.map.title")}
@@ -218,7 +218,7 @@ export default function ContactPage() {
                     <MapPin className="h-10 w-10 text-white" />
                   </div>
                   <h3
-                    className="text-xl font-bold text-[#36302a]"
+                    className="text-xl font-bold text-[#263d34]"
                     style={{ marginBottom: "0.75rem" }}
                   >
                     {t("contact.map.location")}

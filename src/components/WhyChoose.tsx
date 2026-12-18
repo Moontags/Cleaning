@@ -41,8 +41,8 @@ export default function WhyChoose() {
               key={it.key}
               className="home-why-item"
             >
-              <h3 className="text-[#36302a] font-medium text-base mb-1.5">{it.title}</h3>
-              <p className="text-[#6e6557] text-sm flex-1 leading-relaxed">{it.desc}</p>
+              <h3 className="text-[#263d34] font-medium text-base mb-1.5">{it.title}</h3>
+              <p className="text-[#364f43] text-sm flex-1 leading-relaxed">{it.desc}</p>
             </div>
           ))}
         </div>

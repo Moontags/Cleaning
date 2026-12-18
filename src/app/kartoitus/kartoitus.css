@@ -148,7 +148,7 @@
 
 .k-input:focus {
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 2px rgba(87, 69, 53, 0.25);
+  box-shadow: 0 0 0 2px rgba(38, 61, 52, 0.25);
 }
 
 .k-input--inline {
@@ -342,7 +342,7 @@
     min-height: 14pt;
     padding: 0 3pt;
     border-radius: 2pt;
-    border-color: #b9ad98;
+    border-color: #afc9ba;
     box-shadow: none;
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;

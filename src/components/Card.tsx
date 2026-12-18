@@ -19,15 +19,15 @@ interface CardProps {
 
 export default function Card({ transparent = false, icon: Icon, title, description, priceFrom, priceUnit, features = [], ctaText, ctaHref = "/order" }: CardProps) {
   return (
-    <article className={`group relative border border-[#e7ded0] rounded-xl overflow-hidden flex flex-col transform hover:-translate-y-1 hover:border-[#d5c9b6] transition-all duration-200 ${transparent ? "bg-transparent" : "bg-[#fbf8f2] hover:bg-[#f3eee5]"}`}>
+    <article className={`service-card group relative border border-[#dbe7de] rounded-xl overflow-hidden flex flex-col transform hover:-translate-y-1 hover:border-[#c2d8ca] transition-all duration-200 ${transparent ? "bg-transparent" : "bg-card hover:bg-[#f4f7f2]"}`}>
       <div className="relative z-10 flex flex-col flex-grow p-6">
         {Icon && (
-          <div className="w-14 h-14 rounded-xl flex items-center justify-center mb-3 border border-white/20 bg-white/10 text-primary" style={{ marginBottom: '0.75rem' }}>
+          <div className="w-14 h-14 rounded-xl flex items-center justify-center mb-3 border border-primary-light/30 bg-primary-light/15 text-primary" style={{ marginBottom: '0.75rem' }}>
             <Icon className="h-6 w-6" />
           </div>
         )}
 
-        <h3 className="text-xl font-semibold text-[#36302a]" style={{ marginBottom: '0.5rem' }}>
+        <h3 className="text-xl font-semibold text-[#263d34]" style={{ marginBottom: '0.5rem' }}>
           {title}
         </h3>
 

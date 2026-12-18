@@ -98,7 +98,7 @@ function OrderForm({ initialService }: { initialService: string }) {
           <div className="bg-gray-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
             <CheckCircle className="h-10 w-10 text-gray-600" />
           </div>
-          <h2 className="text-3xl font-bold text-[#36302a] mb-4">
+          <h2 className="text-3xl font-bold text-[#263d34] mb-4">
             {t("order.success.title")}
           </h2>
           <p className="text-gray-600 text-lg">{t("order.success.message")}</p>
@@ -309,7 +309,7 @@ function OrderForm({ initialService }: { initialService: string }) {
 
           {/* Additional Info - KORJATTU KÄYTTÄMÄÄN KÄÄNNÖSAVAIMIA */}
           <div className="bg-transparent p-5 rounded-xl" style={{ marginTop: '2rem' }}>
-            <h3 className="font-semibold text-[#36302a] mb-3">{t('order.next.title')}</h3>
+            <h3 className="font-semibold text-[#263d34] mb-3">{t('order.next.title')}</h3>
 
             <ol className="flex flex-col gap-4 text-gray-700">
               {[t('order.next.step1'), t('order.next.step2'), t('order.next.step3'), t('order.next.step4')].map((step, i) => (

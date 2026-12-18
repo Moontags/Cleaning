@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight, ClipboardList, Droplets, MapPin, Sparkles } from "lucide-react";
+import { ArrowUpRight, ClipboardList, Droplets, MapPin, Sparkles } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const quoteHref = "/order?service=machine_floor_cleaning";
@@ -21,7 +21,6 @@ export function FloorCleaningHero() {
           <p className="floor-campaign-lead">{t("campaign.hero.description")}</p>
           <div className="floor-campaign-actions">
             <Link href={quoteHref} className="btn-primary floor-campaign-button">{t("campaign.quote")}</Link>
-            <a href="#tyon-jalki" className="floor-campaign-text-link">{t("campaign.seeResults")}<ArrowDown size={17} aria-hidden="true" /></a>
           </div>
           <div className="floor-campaign-price">
             <strong>{t("pricing.floor.from")}</strong>

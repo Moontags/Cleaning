@@ -1,4 +1,4 @@
-export default function WaveBottom({ color = "#faf8f3" }: { color?: string }) {
+export default function WaveBottom({ color = "#fafcf9" }: { color?: string }) {
   return (
     <div className="absolute -bottom-0.5 left-0 right-0">
       <svg

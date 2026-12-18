@@ -236,7 +236,7 @@ export default function KartoitusPage() {
       <form className="k-doc" onSubmit={(e) => e.preventDefault()}>
         <div className="k-doc-head">
           <div className="k-brand">
-            <Logo color="#655c4e" className="k-logo" />
+            <Logo color="#394f46" className="k-logo" />
             <span className="k-brand-name">SIIVOUSOTE</span>
           </div>
           <h1 className="k-doc-title">
