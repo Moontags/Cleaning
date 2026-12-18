@@ -1,11 +1,5 @@
 "use client";
 
-import {
-  Building2,
-  Store,
-  Factory,
-  Home,
-} from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import Hero from "@/components/Hero";
 import Card from "@/components/Card";
@@ -16,7 +10,6 @@ export default function PricingPage() {
 
   const pricingPlans = [
     {
-      icon: Building2,
       name: t("services.office.title"),
       description: t("pricing.office.desc"),
       features: [
@@ -33,7 +26,6 @@ export default function PricingPage() {
       popular: false,
     },
     {
-      icon: Store,
       name: t("services.business.title"),
       description: t("pricing.business.desc"),
       features: [
@@ -50,7 +42,6 @@ export default function PricingPage() {
       popular: false,
     },
     {
-      icon: Factory,
       name: t("services.industrial.title"),
       description: t("pricing.industrial.desc"),
       features: [
@@ -67,7 +58,6 @@ export default function PricingPage() {
       popular: false,
     },
     {
-      icon: Home,
       name: t("services.construction_end.title"),
       description: t("pricing.construction.desc"),
       features: [
@@ -84,7 +74,6 @@ export default function PricingPage() {
       popular: false,
     },
     {
-      icon: Home,
       name: t("services.home_cleaning.title"),
       description: t("pricing.home.desc"),
       features: [
@@ -118,11 +107,11 @@ export default function PricingPage() {
           className="pricing-plans grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
           style={{ gap: "1.25rem" }}
         >
-          <FloorCleaningPrice showDetails />
+          <FloorCleaningPrice showDetails transparent />
           {pricingPlans.map((plan, index) => (
             <Card
+              transparent
               key={index}
-              icon={plan.icon}
               title={plan.name}
               description={plan.description}
               priceFrom={plan.priceFrom}

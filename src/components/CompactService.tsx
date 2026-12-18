@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, Check } from "lucide-react";
+import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const services = {
@@ -28,7 +28,7 @@ export default function CompactService({ service }: { service: keyof typeof serv
         <div className="service-screen-details">
           <ul className="service-screen-list">
             {[1, 2, 3].map((item) => (
-              <li key={item}><Check size={18} aria-hidden="true" /><span>{t(`compact.${service}.item${item}`)}</span></li>
+              <li key={item}><span>{t(`compact.${service}.item${item}`)}</span></li>
             ))}
           </ul>
           {service === "floor" && (

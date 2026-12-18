@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Mail, Phone, MapPin } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { LAATUTAKUU_URL } from "./LaatutakuuBadge";
 
@@ -165,19 +164,16 @@ export default function Footer() {
             </h4>
             <ul style={{ display: 'flex', flexDirection: 'column', gap: '0.625rem' }}>
               <li className="flex items-center" style={{ gap: '0.5rem' }}>
-                <Mail className="h-4 w-4 text-primary shrink-0" />
                 <a href="mailto:info@siivousote.fi" className={linkClass}>
                   info@siivousote.fi
                 </a>
               </li>
               <li className="flex items-center" style={{ gap: '0.5rem' }}>
-                <Phone className="h-4 w-4 text-primary shrink-0" />
                 <a href="tel:+358402183270" className={linkClass}>
                   +358 40 218 3270
                 </a>
               </li>
               <li className="flex items-start" style={{ gap: '0.5rem' }}>
-                <MapPin className="h-4 w-4 text-primary shrink-0" style={{ marginTop: '2px' }} />
                 <span className="text-xs text-[#364f43]">
                   Petsamonkatu
                   <br />

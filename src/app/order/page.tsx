@@ -2,7 +2,7 @@
 
 import { Suspense, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { Send, CheckCircle, ChevronDown } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import Hero from "@/components/Hero";
 
@@ -95,9 +95,6 @@ function OrderForm({ initialService }: { initialService: string }) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-transparent">
         <div className="text-center p-8">
-          <div className="bg-gray-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
-            <CheckCircle className="h-10 w-10 text-gray-600" />
-          </div>
           <h2 className="text-3xl font-bold text-[#263d34] mb-4">
             {t("order.success.title")}
           </h2>
@@ -293,7 +290,6 @@ function OrderForm({ initialService }: { initialService: string }) {
               }`}
               style={{ gap: "0.5rem" }}
             >
-              <Send className="h-5 w-5" />
               <span>
                 {isLoading ? t("order.form.sending") : t("order.form.submit")}
               </span>

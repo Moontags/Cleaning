@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 export default function PageBackground() {
   const pathname = usePathname();
 
-  if (!["/about", "/pricing", "/contact", "/order", "/services"].includes(pathname) && !pathname.startsWith("/services/")) return null;
+  if (!["/", "/about", "/pricing", "/contact", "/order", "/services"].includes(pathname) && !pathname.startsWith("/services/")) return null;
 
   return (
     <div className="site-page-background" aria-hidden="true">

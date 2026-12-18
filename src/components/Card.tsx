@@ -45,11 +45,8 @@ export default function Card({ transparent = false, icon: Icon, title, descripti
         {features.length > 0 && (
           <ul className="flex-grow" style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '1rem' }}>
             {features.map((f, i) => (
-              <li key={i} className="flex items-start">
-                <div className="bg-gray-50 rounded-full p-1 flex-shrink-0" style={{ marginRight: '0.75rem' }}>
-                  <svg className="h-4 w-4 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>
-                </div>
-                <span className="text-gray-700 text-sm leading-tight">{f}</span>
+              <li key={i} className="text-gray-700 text-sm leading-snug border-b border-[#e6eee8] last:border-b-0" style={{ paddingBottom: '0.5rem' }}>
+                {f}
               </li>
             ))}
           </ul>

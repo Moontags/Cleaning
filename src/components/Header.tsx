@@ -200,7 +200,6 @@ export default function Header() {
                   padding: "0 0.875rem",
                 }}
               >
-                <span className="text-lg">🇫🇮</span>
                 <span className="text-sm font-medium">FI</span>
               </button>
               <button
@@ -216,7 +215,6 @@ export default function Header() {
                   padding: "0 0.875rem",
                 }}
               >
-                <span className="text-lg">🇬🇧</span>
                 <span className="text-sm font-medium">EN</span>
               </button>
             </div>
@@ -354,7 +352,6 @@ export default function Header() {
                     padding: "0 1rem",
                   }}
                 >
-                  <span className="text-lg">🇫🇮</span>
                   <span className="text-sm font-medium">FI</span>
                 </button>
                 <button
@@ -370,7 +367,6 @@ export default function Header() {
                     padding: "0 1rem",
                   }}
                 >
-                  <span className="text-lg">🇬🇧</span>
                   <span className="text-sm font-medium">EN</span>
                 </button>
               </div>

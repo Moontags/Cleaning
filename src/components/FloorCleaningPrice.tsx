@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { Sparkles } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function FloorCleaningPrice({ showDetails = false, transparent = false }: { showDetails?: boolean; transparent?: boolean }) {
@@ -9,7 +8,6 @@ export default function FloorCleaningPrice({ showDetails = false, transparent = 
 
   return (
     <article className={`service-card flex flex-col gap-4 rounded-xl border border-gray-200 p-6 ${transparent ? "bg-transparent" : "bg-card"}`}>
-      <Sparkles className="h-7 w-7 text-primary" aria-hidden="true" />
       <h3 className="text-xl font-semibold text-gray-800">{t("services.floor.title")}</h3>
       <p className="text-2xl font-bold text-primary-dark">{t("pricing.floor.from")}</p>
       <p className="text-sm text-gray-700">{t("pricing.floor.consumer")}</p>

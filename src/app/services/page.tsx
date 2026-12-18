@@ -1,16 +1,16 @@
 "use client";
 
 import Link from "next/link";
-import { Building2, Store, Factory, Home, Construction, Sparkles, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const services = [
-  { key: "floor", title: "services.floor.title", route: "machine-floor-cleaning", icon: Sparkles },
-  { key: "office", title: "services.office.title", route: "office-cleaning", icon: Building2 },
-  { key: "business", title: "services.business.title", route: "commercial-cleaning", icon: Store },
-  { key: "industrial", title: "services.industrial.title", route: "industrial-cleaning", icon: Factory },
-  { key: "construction", title: "services.construction_end.title", route: "post-construction-cleaning", icon: Construction },
-  { key: "home", title: "services.home_cleaning.title", route: "home-cleaning", icon: Home },
+  { key: "floor", title: "services.floor.title", route: "machine-floor-cleaning" },
+  { key: "office", title: "services.office.title", route: "office-cleaning" },
+  { key: "business", title: "services.business.title", route: "commercial-cleaning" },
+  { key: "industrial", title: "services.industrial.title", route: "industrial-cleaning" },
+  { key: "construction", title: "services.construction_end.title", route: "post-construction-cleaning" },
+  { key: "home", title: "services.home_cleaning.title", route: "home-cleaning" },
 ];
 
 export default function ServicesPage() {
@@ -23,9 +23,8 @@ export default function ServicesPage() {
         <p className="service-screen-intro">{t("compact.services.intro")}</p>
       </div>
       <div className="services-overview-grid">
-        {services.map(({ key, title, route, icon: Icon }) => (
+        {services.map(({ key, title, route }) => (
           <Link key={key} href={`/services/${route}`} className="services-overview-link">
-            <Icon size={24} aria-hidden="true" />
             <h2>{t(title)}</h2>
             <p>{t(`compact.${key}.intro`)}</p>
             <ArrowUpRight className="services-overview-arrow" size={18} aria-hidden="true" />
