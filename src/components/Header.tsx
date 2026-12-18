@@ -371,13 +371,6 @@ export default function Header() {
                 </button>
               </div>
 
-              {/* Laatutakuu-ketjujäsenyys (mobiili) */}
-              <div
-                className="flex justify-center"
-                style={{ paddingTop: "0.75rem" }}
-              >
-                <LaatutakuuBadge height={MOBILE_EMPHASIS_HEIGHT} />
-              </div>
             </div>
           </div>
         )}
