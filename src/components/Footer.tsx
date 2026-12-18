@@ -20,7 +20,20 @@ export default function Footer() {
   return (
     <footer className="bg-[#fafcf9] border-t border-[#dbe7de] text-[#364f43]">
       <div className="section-container" style={{ paddingTop: '2rem', paddingBottom: '1.5rem' }}>
-        <div className="grid grid-cols-1 md:grid-cols-4" style={{ gap: '2.5rem' }}>
+        {/* Mobiilissa vain tiivis rivi: yhteystiedot ja tärkeimmät linkit. */}
+        <div className="md:hidden flex flex-col text-xs text-[#364f43]" style={{ gap: '0.5rem' }}>
+          <div className="flex flex-wrap" style={{ gap: '0.25rem 1rem' }}>
+            <a href="tel:+358402183270" className={linkClass}>+358 40 218 3270</a>
+            <a href="mailto:info@siivousote.fi" className={linkClass}>info@siivousote.fi</a>
+          </div>
+          <div className="flex flex-wrap" style={{ gap: '0.25rem 1rem' }}>
+            <Link href="/terms" className={linkClass}>{t('nav.terms')}</Link>
+            <Link href="/contact" className={linkClass}>{t('nav.contact')}</Link>
+            <span>Y-tunnus 2166541-5</span>
+          </div>
+        </div>
+
+        <div className="hidden md:grid md:grid-cols-4" style={{ gap: '2.5rem' }}>
           {/* Service Areas */}
           <div>
             <h4 className={headingClass} style={{ marginBottom: '0.75rem' }}>
@@ -186,8 +199,8 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div
-          className="border-t border-[#dbe7de] flex justify-between text-[11px] text-[#425e50]"
-          style={{ marginTop: '2rem', paddingTop: '0.875rem' }}
+          className="border-t border-[#dbe7de] flex justify-between text-[11px] text-[#425e50] mt-4 md:mt-8"
+          style={{ paddingTop: '0.875rem' }}
         >
           <span>© {currentYear} Siivousote</span>
           <span>{t('footer.rights')}</span>
