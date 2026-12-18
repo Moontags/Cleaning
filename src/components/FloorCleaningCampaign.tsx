@@ -18,10 +18,10 @@ export function FloorCleaningHero() {
           <h1 id="floor-campaign-title">{t("campaign.hero.title")}<br /><span>{t("campaign.hero.titleAccent")}</span></h1>
           <p className="floor-campaign-lead">{t("campaign.hero.description")}</p>
           <div className="floor-campaign-actions">
-            <Link href={quoteHref} className="btn-primary floor-campaign-button">{t("campaign.quote")}</Link>
+            <Link href={quoteHref} className="btn-primary floor-campaign-button floor-campaign-button-ghost">{t("campaign.quote")}</Link>
           </div>
           <div className="floor-campaign-price">
-            <strong>{t("pricing.floor.from")}</strong>
+            <strong>{t("campaign.hero.price")}</strong>
             <span>{t("pricing.floor.consumer")} · {t("pricing.floor.minimum")}</span>
           </div>
           <p className="floor-campaign-location">{t("campaign.region")}</p>

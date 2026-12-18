@@ -732,3 +732,14 @@ body:has(.home-story) .site-page-background > img {
 .ba-slider .floor-campaign-image-tag,
 .ba-slider-handle { z-index: 2; }
 .ba-slider-input { z-index: 3; }
+
+/* Etusivun tarjousnappi: läpinäkyvä tausta ja tumma teksti. */
+.btn-primary.floor-campaign-button-ghost,
+.btn-primary.floor-campaign-button-ghost:hover {
+  background: transparent;
+  color: #263d34;
+  border: 1.5px solid #263d34;
+  box-shadow: none;
+}
+.btn-primary.floor-campaign-button-ghost:hover { background: #263d340d; }
+
