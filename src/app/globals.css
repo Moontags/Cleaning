@@ -450,7 +450,7 @@ body:has(.site-page-background) {
   position: absolute;
   inset: 0;
   /* Vasen reuna pidetään vaaleampana tekstin luettavuuden vuoksi. */
-  background: linear-gradient(90deg, #f4f7f2d4, #f4f7f2bd 55%, #f4f7f2a8);
+  background: linear-gradient(90deg, #f4f7f2c4, #f4f7f2ab 55%, #f4f7f294);
 }
 body:has(.site-page-background) .site-photo-hero,
 body:has(.site-page-background) footer {
@@ -660,8 +660,10 @@ body:has(.service-screen) main { min-height: 0; }
 .ba-slider-handle > span::after { right: 11px; border-left: 7px solid #385e50; }
 .ba-slider-input {
   position: absolute; inset: 0; width: 100%; height: 100%;
-  margin: 0; opacity: 0; cursor: ew-resize;
+  margin: 0; opacity: 0; pointer-events: none;
 }
+.ba-slider { cursor: ew-resize; -webkit-user-select: none; -webkit-touch-callout: none; }
+.ba-slider img { pointer-events: none; -webkit-user-drag: none; }
 .ba-slider:has(.ba-slider-input:focus-visible) { outline: 3px solid #385e50; outline-offset: 4px; }
 .home-story .floor-campaign-gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; align-items: start; }
 .home-story .floor-campaign-gallery-grid figure:first-child { grid-row: auto; }

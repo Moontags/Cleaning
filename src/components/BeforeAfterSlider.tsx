@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import type React from "react";
 import Image from "next/image";
 
 type Props = {
@@ -79,8 +80,47 @@ export default function BeforeAfterSlider({
 
   const takeOver = () => { stopped.current = true; };
 
+  // Kosketus ja hiiri: vaakasuora veto siirtää säädintä, pystysuora veto
+  // vierittää sivua normaalisti (touch-action: pan-y), ja napautus siirtää
+  // säätimen kohtaan. Range-input jää näppäimistöä ja ruudunlukijoita varten.
+  const drag = useRef<{ id: number; x: number; y: number; active: boolean } | null>(null);
+  const posFrom = (clientX: number) => {
+    const r = root.current!.getBoundingClientRect();
+    return Math.min(100, Math.max(0, ((clientX - r.left) / r.width) * 100));
+  };
+  const capture = (id: number) => { try { root.current?.setPointerCapture(id); } catch { /* osoitin ehti jo poistua */ } };
+  const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, active: e.pointerType === "mouse" };
+    if (e.pointerType === "mouse") { takeOver(); setPos(posFrom(e.clientX)); capture(e.pointerId); e.preventDefault(); }
+  };
+  const onPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    const d = drag.current;
+    if (!d || d.id !== e.pointerId) return;
+    if (!d.active) {
+      const dx = Math.abs(e.clientX - d.x), dy = Math.abs(e.clientY - d.y);
+      if (dx < 6 && dy < 6) return;
+      if (dy > dx) { drag.current = null; return; }
+      d.active = true; takeOver(); capture(e.pointerId);
+    }
+    setPos(posFrom(e.clientX));
+  };
+  const onPointerUp = (e: React.PointerEvent<HTMLDivElement>) => {
+    const d = drag.current;
+    if (d && d.id === e.pointerId && !d.active && e.type === "pointerup") { takeOver(); setPos(posFrom(e.clientX)); }
+    drag.current = null;
+  };
+
   return (
-    <div ref={root} className="ba-slider" style={{ ["--ba-pos" as string]: `${pos}%` }}>
+    <div
+      ref={root}
+      className="ba-slider"
+      style={{ ["--ba-pos" as string]: `${pos}%` }}
+      onPointerDown={onPointerDown}
+      onPointerMove={onPointerMove}
+      onPointerUp={onPointerUp}
+      onPointerCancel={onPointerUp}
+    >
       <Image src={after} alt={afterAlt} fill sizes="(max-width: 767px) 100vw, 50vw" className="floor-campaign-cover" style={{ objectPosition: position }} />
       <div className="ba-slider-before">
         <Image src={before} alt={beforeAlt} fill sizes="(max-width: 767px) 100vw, 50vw" className="floor-campaign-cover" style={{ objectPosition: position }} />
@@ -93,7 +133,6 @@ export default function BeforeAfterSlider({
         min={0}
         max={100}
         value={Math.round(pos)}
-        onPointerDown={takeOver}
         onKeyDown={takeOver}
         onChange={(e) => { takeOver(); setPos(Number(e.target.value)); }}
         aria-label={sliderLabel}
