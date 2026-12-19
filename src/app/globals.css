@@ -743,3 +743,12 @@ body:has(.home-story) .site-page-background > img {
 }
 .btn-primary.floor-campaign-button-ghost:hover { background: #263d340d; }
 
+/* Etusivun tarjousnappi: mobiilissa sivun lopussa footerin yläpuolella. */
+.floor-campaign-mobile-cta { display: none; }
+@media (max-width: 767px) {
+  .floor-campaign-hero .floor-campaign-actions { display: none; }
+  .floor-campaign-hero .floor-campaign-price { margin-top: 28px; }
+  .floor-campaign-mobile-cta { display: block; padding-bottom: 40px; }
+  .home-story .home-why-inner { padding-bottom: 32px; }
+  .floor-campaign-mobile-cta .floor-campaign-button { width: 100%; }
+}

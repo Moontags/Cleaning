@@ -1,7 +1,7 @@
 "use client";
 
 import WhyChoose from "@/components/WhyChoose";
-import { FloorCleaningHero, FloorCleaningResults, FloorCleaningGallery } from "@/components/FloorCleaningCampaign";
+import { FloorCleaningHero, FloorCleaningResults, FloorCleaningGallery, FloorCleaningMobileCta } from "@/components/FloorCleaningCampaign";
 
 export default function HomePage() {
   return (
@@ -11,6 +11,7 @@ export default function HomePage() {
         <FloorCleaningResults />
         <FloorCleaningGallery />
         <WhyChoose />
+        <FloorCleaningMobileCta />
       </div>
     </div>
   );

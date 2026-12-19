@@ -96,3 +96,13 @@ export function FloorCleaningGallery() {
     </section>
   );
 }
+
+// Mobiilissa tarjousnappi näytetään etusivun lopussa, footerin yläpuolella.
+export function FloorCleaningMobileCta() {
+  const { t } = useLanguage();
+  return (
+    <div className="section-container floor-campaign-mobile-cta">
+      <Link href={quoteHref} className="btn-primary floor-campaign-button floor-campaign-button-ghost">{t("campaign.quote")}</Link>
+    </div>
+  );
+}
