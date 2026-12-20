@@ -754,3 +754,6 @@ body:has(.home-story) .site-page-background > img {
   .home-story .home-why-inner { padding-bottom: 32px; }
   .floor-campaign-mobile-cta .floor-campaign-button { width: 100%; }
 }
+
+/* Joulutervehdys etusivun yläosassa. */
+.floor-campaign-greeting { max-width: 520px; margin-top: 22px; color: #385e50; font-size: 15px; font-style: italic; line-height: 1.6; }

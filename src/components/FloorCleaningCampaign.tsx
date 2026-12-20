@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import BeforeAfterSlider from "./BeforeAfterSlider";
+import SeasonGreeting from "./SeasonGreeting";
 
 const quoteHref = "/order?service=machine_floor_cleaning";
 
@@ -25,6 +26,7 @@ export function FloorCleaningHero() {
             <span>{t("pricing.floor.consumer")} · {t("pricing.floor.minimum")}</span>
           </div>
           <p className="floor-campaign-location">{t("campaign.region")}</p>
+          <SeasonGreeting className="floor-campaign-greeting" text={t("campaign.hero.greeting")} />
         </div>
       </div>
     </section>
